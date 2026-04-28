@@ -1,0 +1,38 @@
+[
+    {
+        "name": "himani",
+        "age": "18",
+        "sex": "Female",
+        "blood": "B+",
+        "height": "153",
+        "weight": "42",
+        "surgery": "No",
+        "surgeryDetail": "",
+        "username": "himani",
+        "password": "12345"
+    },
+    {
+        "name": "hi",
+        "age": "18",
+        "sex": "Female",
+        "blood": "B+",
+        "height": "153",
+        "weight": "42",
+        "surgery": "No",
+        "surgeryDetail": "",
+        "username": "hi",
+        "password": "1234"
+    },
+    {
+        "name": "mmmm",
+        "age": "12",
+        "sex": "Other",
+        "blood": "AB+",
+        "height": "15",
+        "weight": "-1",
+        "surgery": "Yes",
+        "surgeryDetail": "eye",
+        "username": "mmm",
+        "password": "mmm"
+    }
+]

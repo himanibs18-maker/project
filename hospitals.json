@@ -1,0 +1,11 @@
+[
+    {
+        "name": "sapthagiri hospital",
+        "speciality": "Neurology",
+        "facilities": "icu, ucme",
+        "beds": "25",
+        "lat": 13.0706,
+        "lon": 77.504,
+        "password": "1234"
+    }
+]

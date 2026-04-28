@@ -1,0 +1,47 @@
+[
+    {
+        "name": "manipal hospital",
+        "speciality": "Multi-speciality",
+        "facilities": "ICU, MRI, OT, Blood Bank, Pharmacy",
+        "beds": "50",
+        "password": "manipal123",
+        "lat": 12.9516,
+        "lon": 77.6474
+    },
+    {
+        "name": "fortis hospital",
+        "speciality": "Cardiology",
+        "facilities": "ICU, Cath Lab, OT, MRI, CT Scan",
+        "beds": "30",
+        "password": "fortis123",
+        "lat": 12.9305,
+        "lon": 77.5933
+    },
+    {
+        "name": "apollo hospital",
+        "speciality": "Multi-speciality",
+        "facilities": "ICU, MRI, OT, NICU, Dialysis",
+        "beds": "40",
+        "password": "apollo123",
+        "lat": 12.9678,
+        "lon": 77.5980
+    },
+    {
+        "name": "narayana health",
+        "speciality": "Cardiology",
+        "facilities": "ICU, OT, Cath Lab, NICU, Blood Bank",
+        "beds": "60",
+        "password": "narayana123",
+        "lat": 12.8997,
+        "lon": 77.6101
+    },
+    {
+        "name": "sakra world hospital",
+        "speciality": "Neurology",
+        "facilities": "ICU, MRI, OT, Neuro ICU, Pharmacy",
+        "beds": "25",
+        "password": "sakra123",
+        "lat": 12.9352,
+        "lon": 77.6869
+    }
+]
